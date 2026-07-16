@@ -1,0 +1,67 @@
+{
+  "language": "vi",
+  "target_duration_seconds": 90,
+  "book": {
+    "title": "Những linh hồn bất tử vì Tổ quốc",
+    "author": "Đại tá – Nhà văn Chi Phan",
+    "publisher": "Nhà xuất bản Thanh niên",
+    "publication_year": 2017,
+    "page_count": 399
+  },
+  "scenes": [
+    {
+      "id": "opening",
+      "duration_seconds": 10,
+      "narration": "Lịch sử dân tộc Việt Nam được viết nên bằng lòng yêu nước, ý chí quật cường và sự hy sinh cao cả của biết bao thế hệ anh hùng.",
+      "on_screen_text": "Những linh hồn bất tử vì Tổ quốc",
+      "visual_type": "title_card",
+      "source_refs": []
+    },
+    {
+      "id": "context",
+      "duration_seconds": 14,
+      "narration": "Hướng đến kỷ niệm 79 năm Ngày Thương binh – Liệt sĩ, Thư viện Nguyễn Đình Chiểu Vĩnh Long trân trọng giới thiệu quyển sách Những linh hồn bất tử vì Tổ quốc, do Đại tá – Nhà văn Chi Phan biên soạn.",
+      "on_screen_text": "Tri ân những người đã hy sinh vì Tổ quốc",
+      "visual_type": "context_card",
+      "source_refs": []
+    },
+    {
+      "id": "content",
+      "duration_seconds": 18,
+      "narration": "Với hơn 60 ký sự chân dung, tác phẩm kể lại cuộc đời, sự cống hiến và những hy sinh cao cả của các anh hùng, liệt sĩ, thương binh và bệnh binh trên khắp mọi miền đất nước.",
+      "on_screen_text": "Hơn 60 ký sự chân dung",
+      "visual_type": "content_card",
+      "source_refs": [
+        {"page": 1, "note": "Book metadata and introduction"}
+      ]
+    },
+    {
+      "id": "structure",
+      "duration_seconds": 16,
+      "narration": "Cuốn sách dày 399 trang, do Nhà xuất bản Thanh niên ấn hành năm 2017, gồm ba phần: những người đã hy sinh trong kháng chiến chống thực dân Pháp; trong kháng chiến chống Mỹ, cứu nước; và trong cuộc chiến bảo vệ biên giới Tổ quốc.",
+      "on_screen_text": "Ba giai đoạn lịch sử - Một lòng yêu nước",
+      "visual_type": "structure_card",
+      "source_refs": [
+        {"page": 1, "note": "Publication metadata and table of contents"}
+      ]
+    },
+    {
+      "id": "stories",
+      "duration_seconds": 18,
+      "narration": "Qua những câu chuyện về liệt sĩ Phan Đình Giót, nữ trinh sát Trần Thị Tính và những người chiến đấu trên tuyến lửa Trường Sơn, bạn đọc cảm nhận sâu sắc vẻ đẹp của một thế hệ đã hiến dâng tuổi xuân và cả cuộc đời cho Tổ quốc.",
+      "on_screen_text": "Những con người bình dị, những hy sinh phi thường",
+      "visual_type": "story_card",
+      "source_refs": [
+        {"page": 42, "note": "Example portrait; verify against supplied PDF"}
+      ]
+    },
+    {
+      "id": "closing",
+      "duration_seconds": 14,
+      "narration": "Đây không chỉ là cuốn sách tôn vinh những anh hùng tiêu biểu, mà còn là lời tri ân đối với hàng triệu chiến sĩ đã ngã xuống vì hòa bình, độc lập của dân tộc. Trân trọng giới thiệu sách đến quý bạn đọc tại Thư viện Nguyễn Đình Chiểu Vĩnh Long.",
+      "on_screen_text": "Đọc để ghi nhớ. Ghi nhớ để tiếp nối.",
+      "visual_type": "closing_card",
+      "source_refs": []
+    }
+  ]
+}
