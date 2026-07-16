@@ -10,7 +10,8 @@ resources are not guaranteed. Keep the repository/notebook and final artifacts i
 copy the active PDF into `/content`, process it there, then copy the completed artifact set
 back to Drive. This also avoids doing many small reads and writes through mounted Drive.
 
-The ready-to-run notebook is `notebooks/01_colab_poc.ipynb`.
+The lightweight renderer notebook is `notebooks/01_colab_poc.ipynb`. The GPU LLM path is
+`notebooks/02_colab_gpu_llm_poc.ipynb`.
 
 ## Current vertical slice
 
@@ -56,7 +57,7 @@ After pushing the repository, run this in a Colab cell:
 !apt-get -qq update && apt-get -qq install -y ffmpeg tesseract-ocr tesseract-ocr-vie
 !git clone https://github.com/YOUR_ACCOUNT/VideoFromPDF.git /content/VideoFromPDF
 %cd /content/VideoFromPDF
-!uv pip install --system -e '.[tts]'
+!uv pip install --system -e '.[gpu,tts]'
 ```
 
 There is no `requirements.txt` in this project by design. `pyproject.toml` defines the

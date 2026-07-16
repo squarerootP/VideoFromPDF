@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 
 from video_from_pdf.director import build_storyboard
-from video_from_pdf.models import SampleInput
+from video_from_pdf.models import BookBrief, BookMetadata, EvidenceItem, SampleInput, SourceRef
 
 
 def test_sample_input_builds_valid_storyboard() -> None:
@@ -21,3 +21,15 @@ def test_storyboard_serializes_vietnamese() -> None:
     payload = build_storyboard(sample).model_dump_json()
 
     assert "Tổ quốc" in payload
+
+
+def test_book_brief_requires_grounded_evidence() -> None:
+    brief = BookBrief(
+        metadata=BookMetadata(title="Sách mẫu"),
+        synopsis="Một bản tóm lược.",
+        notable_stories=[
+            EvidenceItem(claim="Nhân vật mẫu", source_refs=[SourceRef(page=3)])
+        ],
+    )
+
+    assert brief.notable_stories[0].source_refs[0].page == 3
